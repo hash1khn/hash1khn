@@ -14,7 +14,7 @@ CS Graduate · 2+ Years Experience · Startup / CTO Experience
 <a href="https://github.com/hash1khn">
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://www.traflinq.com/">
+<a href="https://hashirahmedkhan.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
