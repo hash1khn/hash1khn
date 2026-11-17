@@ -4,7 +4,7 @@
 
 ### Backend-focused Full-Stack Engineer · AI Engineering
 
-CS Graduate · 2+ Years Experience · Startup / CTO Experience
+CS Graduate · 3+ Years Experience · Startup / CTO Experience
 
 <br />
 
