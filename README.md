@@ -28,8 +28,8 @@ CS Graduate · 3+ Years Experience · Startup / CTO Experience
 
 ## Now
 
-- **CTO at Cort Technologies** (since Dec 2025). Cort is a corporate transport provider, and I lead engineering across it and **[Traflinq](https://www.traflinq.com/)**, its B2B SaaS platform for cutting corporate transport costs. Stack: NestJS, PostgreSQL/PostGIS, Redis, React Native/Expo, Next.js and AWS.
-- **Senior Lead Engineer (contract) at Parchi**, a student loyalty app. I'm the primary backend engineer.
+- **CTO at Cort Technologies** (since Dec 2025). I lead engineering for Cort, a corporate transport provider, and **[Traflinq](https://www.traflinq.com/)**, its B2B SaaS for cutting transport costs, which is used by 40+ fleets in Karachi and Lahore. I shipped background location tracking, server-side geofencing and FCM/APNs push for the shuttle and chauffeur apps (live on the App Store and Google Play), and I run production on AWS with infrastructure as code (CDK: ECS Fargate, ALB, EC2 for PostgreSQL and Valhalla routing, CloudWatch alerts) with CI/CD on GitHub Actions.
+- **Senior Lead Engineer (contract) at Parchi Pakistan** (since Jan 2026). I'm the primary backend engineer on a student loyalty platform with 10k+ users. I built the NestJS + Prisma/PostgreSQL APIs for student KYC, Parchi ID, offers, redemptions, notifications and admin analytics, secured with JWT, rate limiting and audit logs.
 
 I'm a backend-focused full-stack engineer (CS, FAST-NUCES) with 3+ years of shipping production products in startups, working on architecture, product decisions and deployment, not just individual features.
 
@@ -42,6 +42,8 @@ I'm a backend-focused full-stack engineer (CS, FAST-NUCES) with 3+ years of ship
 | **[genqueue](https://github.com/hash1khn/genqueue)** 🚧 | A cost-aware async job pipeline for GenAI inference, in active development. Designed around idempotent submission, priority lanes, backpressure, a transactional outbox to Redis Streams, smart retries, a DLQ and per-tenant GPU-cost accounting | Go · PostgreSQL · Redis Streams · Prometheus · OpenTelemetry |
 | **[ai-hr-agent-backend](https://github.com/hash1khn/ai-hr-agent-backend)** | A multi-tenant RAG HR assistant that answers in English, Urdu and Roman Urdu, using only the company's own policy documents, with citations | Python · FastAPI · pgvector · OpenRouter |
 | **[ai-services](https://github.com/hash1khn/ai-services)** | LLM resume screening with structured output and model fallback, plus an agent that books interviews from Google Calendar free slots using single-use Redis tokens | Python · FastAPI · Redis · Google Calendar API |
+| **[Sahara](https://github.com/SaharaHealth/sahara-clinic-os)** (live) | A bilingual (Arabic/English) multi-tenant clinic platform for UAE outpatient practices, live in 19 clinics with 56 doctors: live OPD token queue, auto-generated appointment slots, WhatsApp booking and invoicing | NestJS · Next.js · Prisma · PostgreSQL |
+| **[TAFS School ERP](https://github.com/TAFCS/tafs-backend)** | A modular school ERP backend: fees and vouchers, attendance, HR, analytics, CASL RBAC, and real-time chat over Socket.IO with a Redis adapter | NestJS · Prisma · PostgreSQL · Redis · Socket.IO |
 | **[StaffSynk](https://github.com/hash1khn/StaffSynk)** | Workforce management with shift scheduling, geofenced time tracking and payroll automation | Flutter · Supabase · Firebase |
 
 ---
