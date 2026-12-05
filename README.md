@@ -20,21 +20,29 @@ CS Graduate · 3+ Years Experience · Startup / CTO Experience
 
 <br /><br />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=64748B&center=true&vCenter=true&width=700&lines=Building+production-ready+backend+systems;Shipping+real+products+from+idea+to+production;Exploring+AI+Agents+%26+LLM+applications;NestJS+%7C+PostgreSQL+%7C+Redis+%7C+TypeScript" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=64748B&center=true&vCenter=true&width=700&lines=Building+production-ready+backend+systems;Shipping+real+products+from+idea+to+production;Exploring+AI+Agents+%26+LLM+applications;NestJS+%7C+Go+%7C+PostgreSQL+%7C+Redis" />
 
 </div>
 
 ---
 
-## 👋 About Me
+## Now
 
-I'm a **Computer Science graduate** and **backend-focused full-stack developer** with 3+ years of hands-on experience building and shipping web and mobile products.
+- **CTO at Cort Technologies** (since Dec 2025). Cort is a corporate transport provider, and I lead engineering across it and **[Traflinq](https://www.traflinq.com/)**, its B2B SaaS platform for cutting corporate transport costs. Stack: NestJS, PostgreSQL/PostGIS, Redis, React Native/Expo, Next.js and AWS.
+- **Building [genqueue](https://github.com/hash1khn/genqueue)** to go deep on Go and distributed systems.
 
-I've worked in startup environments where I've been involved beyond development — from **backend architecture and technical decisions to product development, deployment, and production systems**.
+I'm a backend-focused full-stack engineer (CS, FAST-NUCES) with 3+ years of shipping production products in startups, working on architecture, product decisions and deployment, not just individual features.
 
-My primary focus is backend development with **TypeScript, Node.js, NestJS, PostgreSQL, and Redis**, while also working across frontend, mobile, cloud infrastructure, and APIs.
+---
 
-I'm currently going deeper into **AI engineering**, building practical applications around LLMs, RAG, tool calling, structured outputs, and AI agents.
+## Featured Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| **[genqueue](https://github.com/hash1khn/genqueue)** 🚧 | A cost-aware async job pipeline for GenAI inference, in active development. Designed around idempotent submission, priority lanes, backpressure, a transactional outbox to Redis Streams, smart retries, a DLQ and per-tenant GPU-cost accounting | Go · PostgreSQL · Redis Streams · Prometheus · OpenTelemetry |
+| **[ai-hr-agent-backend](https://github.com/hash1khn/ai-hr-agent-backend)** | A multi-tenant RAG HR assistant that answers in English, Urdu and Roman Urdu, using only the company's own policy documents, with citations | Python · FastAPI · pgvector · OpenRouter |
+| **[ai-services](https://github.com/hash1khn/ai-services)** | LLM resume screening with structured output and model fallback, plus an agent that books interviews from Google Calendar free slots using single-use Redis tokens | Python · FastAPI · Redis · Google Calendar API |
+| **[StaffSynk](https://github.com/hash1khn/StaffSynk)** | Workforce management with shift scheduling, geofenced time tracking and payroll automation | Flutter · Supabase · Firebase |
 
 ---
 
@@ -83,10 +91,10 @@ I'm currently going deeper into **AI engineering**, building practical applicati
 ## Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,express,python,postgres,redis,prisma" />
+<img src="https://skillicons.dev/icons?i=ts,go,nodejs,nestjs,python,fastapi,postgres,redis,prisma" />
 </p>
 
-`TypeScript` · `JavaScript` · `Node.js` · `NestJS` · `Express` · `Python` · `Prisma`
+`TypeScript` · `Go` · `Node.js` · `NestJS` · `Python` · `FastAPI` · `Express` · `Prisma`
 
 ---
 
@@ -106,7 +114,7 @@ I'm currently going deeper into **AI engineering**, building practical applicati
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,supabase" />
 </p>
 
-`PostgreSQL` · `MongoDB` · `MySQL` · `Redis` · `Supabase`
+`PostgreSQL` · `PostGIS` · `pgvector` · `MongoDB` · `MySQL` · `Redis` · `Supabase`
 
 ---
 
@@ -116,39 +124,13 @@ I'm currently going deeper into **AI engineering**, building practical applicati
 <img src="https://skillicons.dev/icons?i=aws,docker,vercel,git,github,linux" />
 </p>
 
-`AWS` · `DigitalOcean` · `Docker` · `Railway` · `Vercel` · `Git` · `GitHub`
+`AWS (CDK)` · `DigitalOcean` · `Docker` · `Railway` · `Vercel` · `Git` · `GitHub`
 
 ---
 
 ## AI / LLM
 
 `LLMs` · `RAG` · `Embeddings` · `Vector Search` · `Hybrid Search` · `Tool Calling` · `Structured Outputs` · `AI Agents` · `Prompt Engineering`
-
----
-
-# Currently Learning
-
-```text
-AI Engineering
-│
-├── LLMs
-├── RAG
-├── Embeddings
-├── Vector Databases
-├── Hybrid Search
-├── Tool Calling
-├── Structured Outputs
-└── AI Agents
-
-Backend / Systems
-│
-├── System Design
-├── Distributed Systems
-├── Caching
-├── PostgreSQL Internals
-├── Redis
-└── Observability
-```
 
 ---
 
