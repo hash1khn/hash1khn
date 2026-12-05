@@ -28,7 +28,7 @@ CS Graduate · 3+ Years Experience · Startup / CTO Experience
 
 ## 👋 About Me
 
-I'm a **Computer Science graduate** and **backend-focused full-stack developer** with 2+ years of hands-on experience building and shipping web and mobile products.
+I'm a **Computer Science graduate** and **backend-focused full-stack developer** with 3+ years of hands-on experience building and shipping web and mobile products.
 
 I've worked in startup environments where I've been involved beyond development — from **backend architecture and technical decisions to product development, deployment, and production systems**.
 
