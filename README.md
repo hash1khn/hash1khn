@@ -29,7 +29,6 @@ CS Graduate · 3+ Years Experience · Startup / CTO Experience
 ## Now
 
 - **CTO at Cort Technologies** (since Dec 2025). Cort is a corporate transport provider, and I lead engineering across it and **[Traflinq](https://www.traflinq.com/)**, its B2B SaaS platform for cutting corporate transport costs. Stack: NestJS, PostgreSQL/PostGIS, Redis, React Native/Expo, Next.js and AWS.
-- **Building [genqueue](https://github.com/hash1khn/genqueue)** to go deep on Go and distributed systems.
 
 I'm a backend-focused full-stack engineer (CS, FAST-NUCES) with 3+ years of shipping production products in startups, working on architecture, product decisions and deployment, not just individual features.
 
