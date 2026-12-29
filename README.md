@@ -6,6 +6,8 @@
 
 CS Graduate · 3+ Years Experience · Startup / CTO Experience
 
+[![ImagineArt Top 50 Certified](https://oss.imagine.art/badge/hash1khn.svg)](https://oss.imagine.art/cert/IA-2026-T50-A2F2C6CE)
+
 <br />
 
 <a href="https://www.linkedin.com/in/hashirahmedkhan/">
